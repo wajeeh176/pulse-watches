@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "npm --prefix client run dev",
-    "build": "npm run vercel-build",
+    "dev": "node init && npm --prefix client run dev",
+    "build": "node init && npm run vercel-build",
     "vercel-build": "npm --prefix client ci && npm --prefix client run build",
-    "build-client": "npm --prefix client run build"
+    "build-client": "node init && npm --prefix client run build"
   },
   "devDependencies": {
     "vite": "^7.3.0"
